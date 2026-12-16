@@ -15,6 +15,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.02
 
 /* HERO: grade em movimento + orbe luminoso */
 .hero{background:radial-gradient(60rem 30rem at 15% 0%,rgba(37,99,235,.32),transparent 60%),var(--bg2);color:var(--ink);padding:5rem 0 6rem;position:relative;overflow:hidden;isolation:isolate}
+.hero-video{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;filter:brightness(.4);pointer-events:none}
 .hero::before{content:"";position:absolute;inset:-50%;z-index:-1;background-image:linear-gradient(rgba(96,165,250,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(96,165,250,.12) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent 75%);mask-image:radial-gradient(closest-side,#000 30%,transparent 75%);animation:grid 14s linear infinite}
 @keyframes grid{to{transform:translate(56px,56px)}}
 .hero::after{content:"";position:absolute;right:-10%;top:-20%;width:46rem;max-width:90vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.35) 0%,rgba(56,189,248,.12) 40%,transparent 68%);pointer-events:none;animation:float 9s ease-in-out infinite alternate}
@@ -70,7 +71,7 @@ h2{font-size:clamp(2rem,5vw,3.25rem);font-weight:800;letter-spacing:-.02em;margi
 .contact p{max-width:34rem;color:#E2EDFF;margin:0 0 1.75rem}
 footer{padding:0 0 2.5rem;color:var(--muted);font-size:.95rem;text-align:center}
 
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero-video{display:none}}
 
 .nav {
     display:flex;
